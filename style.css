@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #238cdc, #7bbced);
+  transition: background 0.5s ease-in-out;
+}
+
+.card {
+  width: 340px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.1);
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid #bbb;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.btn {
+  width: 100%;
+  padding: 11px;
+  border-radius: 10px;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 12px;
+  transition: 0.25s;
+}
+
+.primary {
+  background: #0077ff;
+}
+
+.primary:hover {
+  background: #005fcc;
+}
+
+.secondary {
+  background: #2ecc71;
+}
+
+.secondary:hover {
+  background: #26a35a;
+}
+
+.icon {
+  width: 100px;
+  margin: 10px 0;
+}
+
+.weather-info h3 {
+  font-size: 20px;
+  color: #333;
+  margin-top: 8px;
+}
+
+#temp {
+  font-size: 40px;
+  color: #0077ff;
+  font-weight: 700;
+}
+
+p {
+  font-size: 17px;
+  color: #444;
+  margin-top: 3px;
+}
+
+.loading {
+  font-size: 16px;
+  color: #0077ff;
+  margin-bottom: 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+@media (max-width: 420px) {
+  .card {
+    width: 90%;
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 18px;
+  }
+
+  #temp {
+    font-size: 34px;
+  }
+
+  input, button {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .icon {
+    width: 80px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+}
